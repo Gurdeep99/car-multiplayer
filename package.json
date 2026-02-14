@@ -1,0 +1,34 @@
+{
+  "name": "2d-car-drift-game",
+  "version": "0.1.0",
+  "private": true,
+  "author": "Gurdeep Singh",
+  "license": "MIT",
+  "engines": {
+    "node": "20.x"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@material-ui/core": "^4.11.2",
+    "@material-ui/icons": "^4.11.2",
+    "@material-ui/styles": "^4.11.2",
+    "@svgr/webpack": "^8.1.0",
+    "autoprefixer": "^10.1.0",
+    "next": "15.1.11",
+    "next-seo": "^4.17.0",
+    "postcss": "^8.2.1",
+    "postcss-100vh-fix": "^1.0.2",
+    "postcss-flexbugs-fixes": "^5.0.2",
+    "postcss-preset-env": "^10.1.3",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-keyboard-event-handler": "^1.5.4",
+    "sass": "^1.30.0",
+    "socket.io-client": "^4.8.3",
+    "tailwindcss": "^2.0.2"
+  }
+}
