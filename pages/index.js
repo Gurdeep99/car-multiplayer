@@ -49,7 +49,7 @@ function Game() {
 
   useEffect(() => {
     // Connect to backend
-    socketRef.current = io("http://localhost:5001");
+    socketRef.current = io("https://socket.gurdeep.net");
 
     socketRef.current.on("connect", () => {
       myIdRef.current = socketRef.current.id;
